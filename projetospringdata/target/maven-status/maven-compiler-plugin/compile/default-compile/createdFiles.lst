@@ -1,5 +1,0 @@
-com\exemplo\usuariosimples\domain\Usuario.class
-com\exemplo\usuariosimples\repository\UsuarioRepository.class
-com\exemplo\usuariosimples\service\UsuarioService.class
-com\exemplo\usuariosimples\controller\UsuarioController.class
-com\exemplo\usuariosimples\UsuarioSimplesApplication.class
