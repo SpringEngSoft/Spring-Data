@@ -1,6 +1,8 @@
 package com.exemplo.usuariosimples.service;
 
 import com.exemplo.usuariosimples.domain.Administrador;
+import com.exemplo.usuariosimples.dto.AdministradorRequestDTO;
+import com.exemplo.usuariosimples.dto.AdministradorResponseDTO;
 import com.exemplo.usuariosimples.repository.AdministradorRepository;
 import org.springframework.stereotype.Service;
 
@@ -15,19 +17,39 @@ public class AdministradorService {
         this.repository = repository;
     }
 
-    public Administrador salvar(Administrador administrador) {
-        return repository.save(administrador);
+    public AdministradorResponseDTO salvar(AdministradorRequestDTO dto) {
+        Administrador administrador = new Administrador(
+                dto.getNome(),
+                dto.getEmail(),
+                dto.getNivelAcesso()
+        );
+
+        Administrador salvo = repository.save(administrador);
+        return toDTO(salvo);
     }
 
-    public List<Administrador> listar() {
-        return repository.findAll();
+    public List<AdministradorResponseDTO> listar() {
+        return repository.findAll()
+                .stream()
+                .map(this::toDTO)
+                .toList();
     }
 
-    public Administrador buscar(Long id) {
-        return repository.findById(id).orElseThrow();
+    public AdministradorResponseDTO buscar(Long id) {
+        Administrador administrador = repository.findById(id).orElseThrow();
+        return toDTO(administrador);
     }
 
     public void deletar(Long id) {
         repository.deleteById(id);
+    }
+
+    private AdministradorResponseDTO toDTO(Administrador administrador) {
+        return new AdministradorResponseDTO(
+                administrador.getId(),
+                administrador.getNome(),
+                administrador.getEmail(),
+                administrador.getNivelAcesso()
+        );
     }
 }

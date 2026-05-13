@@ -1,6 +1,8 @@
 package com.exemplo.usuariosimples.service;
 
 import com.exemplo.usuariosimples.domain.Aluno;
+import com.exemplo.usuariosimples.dto.AlunoRequestDTO;
+import com.exemplo.usuariosimples.dto.AlunoResponseDTO;
 import com.exemplo.usuariosimples.repository.AlunoRepository;
 import org.springframework.stereotype.Service;
 
@@ -15,19 +17,39 @@ public class AlunoService {
         this.repository = repository;
     }
 
-    public Aluno salvar(Aluno aluno) {
-        return repository.save(aluno);
+    public AlunoResponseDTO salvar(AlunoRequestDTO dto) {
+        Aluno aluno = new Aluno(
+                dto.getNome(),
+                dto.getEmail(),
+                dto.getMatricula()
+        );
+
+        Aluno salvo = repository.save(aluno);
+        return toDTO(salvo);
     }
 
-    public List<Aluno> listar() {
-        return repository.findAll();
+    public List<AlunoResponseDTO> listar() {
+        return repository.findAll()
+                .stream()
+                .map(this::toDTO)
+                .toList();
     }
 
-    public Aluno buscar(Long id) {
-        return repository.findById(id).orElseThrow();
+    public AlunoResponseDTO buscar(Long id) {
+        Aluno aluno = repository.findById(id).orElseThrow();
+        return toDTO(aluno);
     }
 
     public void deletar(Long id) {
         repository.deleteById(id);
+    }
+
+    private AlunoResponseDTO toDTO(Aluno aluno) {
+        return new AlunoResponseDTO(
+                aluno.getId(),
+                aluno.getNome(),
+                aluno.getEmail(),
+                aluno.getMatricula()
+        );
     }
 }

@@ -1,7 +1,9 @@
 package com.exemplo.usuariosimples.controller;
 
-import com.exemplo.usuariosimples.domain.Administrador;
+import com.exemplo.usuariosimples.dto.AdministradorRequestDTO;
+import com.exemplo.usuariosimples.dto.AdministradorResponseDTO;
 import com.exemplo.usuariosimples.service.AdministradorService;
+import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -20,17 +22,17 @@ public class AdministradorController {
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public Administrador criar(@RequestBody Administrador administrador) {
-        return service.salvar(administrador);
+    public AdministradorResponseDTO criar(@Valid @RequestBody AdministradorRequestDTO dto) {
+        return service.salvar(dto);
     }
 
     @GetMapping
-    public List<Administrador> listar() {
+    public List<AdministradorResponseDTO> listar() {
         return service.listar();
     }
 
     @GetMapping("/{id}")
-    public Administrador buscar(@PathVariable Long id) {
+    public AdministradorResponseDTO buscar(@PathVariable Long id) {
         return service.buscar(id);
     }
 

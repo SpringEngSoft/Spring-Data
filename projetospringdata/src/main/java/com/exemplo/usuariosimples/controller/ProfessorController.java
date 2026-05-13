@@ -1,7 +1,9 @@
 package com.exemplo.usuariosimples.controller;
 
-import com.exemplo.usuariosimples.domain.Professor;
+import com.exemplo.usuariosimples.dto.ProfessorRequestDTO;
+import com.exemplo.usuariosimples.dto.ProfessorResponseDTO;
 import com.exemplo.usuariosimples.service.ProfessorService;
+import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -20,17 +22,17 @@ public class ProfessorController {
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public Professor criar(@RequestBody Professor professor) {
-        return service.salvar(professor);
+    public ProfessorResponseDTO criar(@Valid @RequestBody ProfessorRequestDTO dto) {
+        return service.salvar(dto);
     }
 
     @GetMapping
-    public List<Professor> listar() {
+    public List<ProfessorResponseDTO> listar() {
         return service.listar();
     }
 
     @GetMapping("/{id}")
-    public Professor buscar(@PathVariable Long id) {
+    public ProfessorResponseDTO buscar(@PathVariable Long id) {
         return service.buscar(id);
     }
 
