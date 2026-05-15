@@ -5,31 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f59ec987-dfa8-4834-a1e8-05988fffe807" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/dto/AdministradorRequestDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/dto/AdministradorResponseDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/dto/AlunoRequestDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/dto/AlunoResponseDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/dto/ProfessorRequestDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/dto/ProfessorResponseDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/dto/UsuarioRequestDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/dto/UsuarioResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.dockerignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application-h2.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application-postgress.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/controller/AdministradorController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/controller/AdministradorController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/controller/AlunoController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/controller/AlunoController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/controller/ProfessorController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/controller/ProfessorController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/controller/UsuarioController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/controller/UsuarioController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/service/AdministradorService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/service/AdministradorService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/service/AlunoService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/service/AlunoService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/service/ProfessorService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/service/ProfessorService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/service/UsuarioService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/service/UsuarioService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/controller/AdministradorController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/controller/AdministradorController.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/controller/AlunoController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/controller/AlunoController.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/controller/ProfessorController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/controller/ProfessorController.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/controller/UsuarioController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/controller/UsuarioController.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/service/AdministradorService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/service/AdministradorService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/service/AlunoService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/service/AlunoService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/service/ProfessorService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/service/ProfessorService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/service/UsuarioService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/service/UsuarioService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/UsuarioSimplesApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/UsuarioSimplesApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -116,7 +99,9 @@
       <workItem from="1777222815573" duration="71000" />
       <workItem from="1777225294115" duration="25000" />
       <workItem from="1777242499140" duration="1284000" />
-      <workItem from="1778671589637" duration="1400000" />
+      <workItem from="1778671589637" duration="1996000" />
+      <workItem from="1778855428137" duration="1280000" />
+      <workItem from="1778857259088" duration="653000" />
     </task>
     <servers />
   </component>

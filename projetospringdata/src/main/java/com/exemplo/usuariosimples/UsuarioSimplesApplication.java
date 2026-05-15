@@ -10,3 +10,4 @@ public class UsuarioSimplesApplication {
         SpringApplication.run(UsuarioSimplesApplication.class, args);
     }
 }
+// LLM, teste com usuario, frontend
