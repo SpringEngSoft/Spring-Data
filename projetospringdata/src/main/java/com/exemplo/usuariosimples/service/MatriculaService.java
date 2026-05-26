@@ -1,10 +1,11 @@
 package com.exemplo.usuariosimples.service;
 
 import com.exemplo.usuariosimples.domain.Matricula;
+import com.exemplo.usuariosimples.dto.MatriculaRequestDTO;
+import com.exemplo.usuariosimples.dto.MatriculaResponseDTO;
 import com.exemplo.usuariosimples.repository.MatriculaRepository;
 import org.springframework.stereotype.Service;
 
-import java.time.LocalDate;
 import java.util.List;
 
 @Service
@@ -16,23 +17,39 @@ public class MatriculaService {
         this.repository = repository;
     }
 
-    public Matricula salvar(Matricula matricula) {
-        if (matricula.getDataMatricula() == null) {
-            matricula.setDataMatricula(LocalDate.now());
-        }
+    public MatriculaResponseDTO salvar(MatriculaRequestDTO dto) {
+        Matricula matricula = new Matricula(
+                dto.getAlunoId(),
+                dto.getCursoId(),
+                dto.getDataMatricula()
+        );
 
-        return repository.save(matricula);
+        Matricula salva = repository.save(matricula);
+        return toDTO(salva);
     }
 
-    public List<Matricula> listar() {
-        return repository.findAll();
+    public List<MatriculaResponseDTO> listar() {
+        return repository.findAll()
+                .stream()
+                .map(this::toDTO)
+                .toList();
     }
 
-    public Matricula buscar(Long id) {
-        return repository.findById(id).orElseThrow();
+    public MatriculaResponseDTO buscar(Long id) {
+        Matricula matricula = repository.findById(id).orElseThrow();
+        return toDTO(matricula);
     }
 
     public void deletar(Long id) {
         repository.deleteById(id);
+    }
+
+    private MatriculaResponseDTO toDTO(Matricula matricula) {
+        return new MatriculaResponseDTO(
+                matricula.getId(),
+                matricula.getAlunoId(),
+                matricula.getCursoId(),
+                matricula.getDataMatricula()
+        );
     }
 }

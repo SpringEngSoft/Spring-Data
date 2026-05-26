@@ -5,14 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f59ec987-dfa8-4834-a1e8-05988fffe807" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.dockerignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/application-h2.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/application-postgress.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/UsuarioSimplesApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/UsuarioSimplesApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,6 +95,8 @@
       <workItem from="1778671589637" duration="1996000" />
       <workItem from="1778855428137" duration="1280000" />
       <workItem from="1778857259088" duration="653000" />
+      <workItem from="1779768671197" duration="31000" />
+      <workItem from="1779801808562" duration="2885000" />
     </task>
     <servers />
   </component>
