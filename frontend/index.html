@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Cursos Gamificado</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Sistema de Cursos Gamificado</h1>
+
+  <div class="container-grid">
+
+    <section>
+      <h2>Cadastrar Curso</h2>
+
+      <input id="cursoNome" type="text" placeholder="Nome do curso">
+      <input id="cursoHoras" type="number" placeholder="Total de horas">
+
+      <button onclick="cadastrarCurso()">Cadastrar Curso</button>
+    </section>
+
+    <section>
+      <h2>Cadastrar Professor</h2>
+
+      <input id="professorNome" type="text" placeholder="Nome do professor">
+      <input id="professorEmail" type="email" placeholder="E-mail do professor">
+      <input id="professorArea" type="text" placeholder="Área do professor">
+
+      <button onclick="cadastrarProfessor()">Cadastrar Professor</button>
+    </section>
+
+    <section>
+      <h2>Cadastrar Aluno</h2>
+
+      <input id="alunoNome" type="text" placeholder="Nome do aluno">
+      <input id="alunoEmail" type="email" placeholder="E-mail do aluno">
+      <input id="alunoMatricula" type="text" placeholder="Matrícula">
+
+      <button onclick="cadastrarAluno()">Cadastrar Aluno</button>
+    </section>
+
+    <section>
+      <h2>Cadastrar Aula</h2>
+
+      <input id="aulaCursoId" type="number" placeholder="ID do curso">
+      <input id="aulaTitulo" type="text" placeholder="Título da aula">
+      <input id="aulaDescricao" type="text" placeholder="Descrição da aula">
+      <input id="aulaOrdem" type="number" placeholder="Ordem da aula">
+
+      <button onclick="cadastrarAula()">Cadastrar Aula</button>
+    </section>
+
+    <section>
+      <h2>Cadastrar Premiação</h2>
+
+      <input id="premiacaoAlunoId" type="number" placeholder="ID do aluno">
+      <input id="premiacaoCursoId" type="number" placeholder="ID do curso">
+      <input id="premiacaoPontos" type="number" placeholder="Pontos">
+      <input id="premiacaoMotivo" type="text" placeholder="Motivo">
+
+      <button onclick="cadastrarPremiacao()">Cadastrar Premiação</button>
+    </section>
+
+  </div>
+
+  <section class="resultado-container">
+
+    <h2>Listagens</h2>
+
+    <div class="botoes-listagem">
+      <button onclick="listarCursos()">Listar Cursos</button>
+      <button onclick="listarProfessores()">Listar Professores</button>
+      <button onclick="listarAlunos()">Listar Alunos</button>
+      <button onclick="listarAulas()">Listar Aulas</button>
+      <button onclick="listarPremiacoes()">Listar Premiações</button>
+    </div>
+
+    <pre id="resultado"></pre>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

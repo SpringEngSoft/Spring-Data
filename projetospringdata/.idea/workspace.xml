@@ -5,7 +5,25 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f59ec987-dfa8-4834-a1e8-05988fffe807" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../frontend/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../frontend/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Projeto-springdata/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Projeto-springdata/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Projeto-springdata/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Projeto-springdata/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Projeto-springdata/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Projeto-springdata/.idea/vcs.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/UsuarioSimplesApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/UsuarioSimplesApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/controller/UsuarioController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/domain/Usuario.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/domain/Usuario.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/dto/UsuarioRequestDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/dto/UsuarioResponseDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/exemplo/usuariosimples/service/UsuarioService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/domain/Aula.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/domain/Aula.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/domain/Premiacao.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/exemplo/usuariosimples/domain/Premiacao.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -96,11 +114,23 @@
       <workItem from="1778855428137" duration="1280000" />
       <workItem from="1778857259088" duration="653000" />
       <workItem from="1779768671197" duration="31000" />
-      <workItem from="1779801808562" duration="2885000" />
+      <workItem from="1779801808562" duration="5101000" />
+      <workItem from="1779837751771" duration="1371000" />
+      <workItem from="1779839872307" duration="1381000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="dependencySupport" implementationName="java:org.springframework:spring-core" />
+    <option featureType="dependencySupport" implementationName="executable:docker" />
+    <option featureType="dependencySupport" implementationName="java:jakarta.validation:jakarta.validation-api" />
+    <option featureType="dependencySupport" implementationName="java:jakarta.persistence:jakarta.persistence-api" />
+    <option featureType="dependencySupport" implementationName="executable:kubectl" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework.data:spring-data-commons" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework.boot:spring-boot" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework:spring-webmvc" />
   </component>
 </project>
